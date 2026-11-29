@@ -2,6 +2,7 @@
 title: "ONGC Apprentice 2026: 3,047 Seats, NAPS Last Date 29 Nov"
 description: "ONGC Apprentice recruitment 2026: 3,047 seats in 24 work centres. NAPS last date extended to 29 Nov, NATS closed 20 Nov. Eligibility, stipend, merit and steps."
 date: 2026-11-21T12:45:00+05:30
+updated: 2026-11-29
 category: govt-exams
 tags: ["ONGC", "apprentice", "ONGC apprentice", "NAPS", "NATS", "ITI", "PSU"]
 image: /images/posts/ongc-apprentice-recruitment-2026-hero.webp
@@ -11,7 +12,7 @@ imageCreditUrl: "https://commons.wikimedia.org/w/index.php?curid=9347333"
 sourceUrl: "https://ongcapprentices.ongc.co.in/"
 faqs:
   - q: "What is the last date for ONGC Apprentice 2026?"
-    a: "The advertisement's last date was 20 November 2026. ONGC's corrigendum of 19 November extended it to 29 November 2026 for NAPS trades only (ITI, 10th/12th, diploma and graduate 'Oil & Gas' trades). NATS trades closed on 20 November."
+    a: "The advertisement's last date was 20 November 2026. ONGC's corrigendum of 19 November extended it to 29 November 2026 for NAPS trades only (ITI, 10th/12th, diploma and graduate 'Oil & Gas' trades). For NATS trades, the corrigendum says nothing, though ONGC's portal also shows 29 November."
   - q: "How many seats are there in ONGC Apprentice 2026?"
     a: "3,047 apprentice seats across 24 ONGC work centres, under Advt. No. ONGC/APPR/1/2026 dated 29 October 2026. The numbers are tentative and may change."
   - q: "Is there an exam for ONGC Apprentice 2026?"
@@ -24,7 +25,9 @@ faqs:
     a: "The advertisement gives 15 December 2026 as the date of result or selection. Results go up on ongcapprentices.ongc.co.in and selected candidates are told by email."
 ---
 
-**ONGC Apprentice recruitment 2026 has 3,047 seats** across 24 work centres, for ITI, diploma, graduate and some 10th/12th pass candidates. If your trade comes under **NAPS**, you can still apply until **29 November 2026**. ONGC extended that date on 19 November. **NATS** trades (engineering and commerce graduate "executive" seats) closed on **20 November**.
+**Update (29 Nov 2026):** **Today is the last day** for NAPS trades. ONGC's portal shows registration closing on **29.11.2026 at 11:59 PM**. ONGC's corrigendum (No. ONGC/APPR/1/2026/Cor-1, dated 19 November) extended the NAPS date "due to technical reasons". The portal also shows 29 November for NATS, but the corrigendum mentions only NAPS, so if you're a NATS applicant, try today and don't count on it. The result is still due on 15 December.
+
+**ONGC Apprentice recruitment 2026 has 3,047 seats** across 24 work centres, for ITI, diploma, graduate and some 10th/12th pass candidates. If your trade comes under **NAPS**, you can apply only **till 11:59 PM tonight, 29 November 2026**. ONGC extended that date on 19 November. **NATS** trades (engineering and commerce graduate "executive" seats) had 20 November in the advertisement.
 
 There's **no exam and no fee**. Selection is on the marks in your qualifying exam, and the result is due on **15 December 2026**.
 
@@ -36,8 +39,8 @@ There's **no exam and no fee**. Selection is on the marks in your qualifying exa
 | Advertisement | ONGC/APPR/1/2026, dated 29 October 2026 |
 | Seats | **3,047** (tentative), in 24 work centres |
 | Applications opened | 29 October 2026 |
-| Last date (NAPS trades) | **29 November 2026** (extended from 20 Nov) |
-| Last date (NATS trades) | 20 November 2026 (closed) |
+| Last date (NAPS trades) | **29 November 2026, 11:59 PM** (extended from 20 Nov) |
+| Last date (NATS trades) | 20 November 2026 in the advert (portal now also shows 29 Nov) |
 | Age | 18–24 years as on 29 November 2026 |
 | Training | 12 months |
 | Stipend | ₹8,200 to ₹12,300 a month |
@@ -46,7 +49,7 @@ There's **no exam and no fee**. Selection is on the marks in your qualifying exa
 | Fee | None mentioned in the advertisement |
 | Official portal | [ongcapprentices.ongc.co.in](https://ongcapprentices.ongc.co.in/) |
 
-**About the extension:** The advertisement and the ONGC apprentice portal still show 20 November. The 29 November date for NAPS comes from ONGC's corrigendum dated 19 November, posted on ongcindia.com. I couldn't open that PDF myself (the site didn't load from here), so before you rely on it, check the NAPS portal still accepts your application.
+**About the extension:** The advertisement says 20 November. ONGC's [corrigendum dated 19 November](https://ongcindia.com/documents/77751/2660534/Corrigendum191126.pdf/177ccb28-2eca-5dd0-5998-1366a4055242) says: "the last date for submission of applications under NAPS has been extended upto 29.11.2026 due to technical reasons." The [ONGC apprentice portal](https://ongcapprentices.ongc.co.in/) now shows NAPS registration closing on 29.11.2026 at 23:59 hrs.
 
 ## Sector-wise seats
 
@@ -133,7 +136,7 @@ There is **no written exam or interview**.
 
 Documents for verification: 10th certificate (date of birth proof), marksheets and certificates of your qualifying course, caste or PwBD certificate if you claim one, ID proof, and your NAPS/NATS registration details. If your marksheet doesn't show the result date, bring a certificate from your college principal that does, because the 3-year rule depends on it.
 
-## How to apply (NAPS trades, till 29 November)
+## How to apply (NAPS trades, till 29 November, 11:59 PM)
 
 1. Go to the NAPS portal, [apprenticeshipindia.gov.in](https://apprenticeshipindia.gov.in), and register as a candidate (Aadhaar, mobile, email). Complete your profile with your education details.
 2. Search for **ONGC** apprenticeship openings, or go through the link on [ongcapprentices.ongc.co.in](https://ongcapprentices.ongc.co.in/).

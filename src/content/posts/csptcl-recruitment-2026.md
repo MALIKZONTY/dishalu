@@ -1,7 +1,8 @@
 ---
-title: "CSPTCL Recruitment 2026: 1,501 Posts, Apply by 26 Nov"
+title: "CSPTCL Recruitment 2026: 1,501 Posts, Apply by 3 Dec"
 description: "CSPTCL recruitment 2026: 1,501 AE, JE, DEO, Attendant and other posts in CG power companies. Post-wise vacancies, age, fee, pay, exam pattern and how to apply."
 date: 2026-11-11T10:40:00+05:30
+updated: 2026-11-29
 category: govt-exams
 tags: ["CSPTCL", "CSPDCL", "CSPGCL", "Chhattisgarh jobs", "Junior Engineer", "Data Entry Operator", "power sector jobs"]
 image: /images/posts/csptcl-recruitment-2026-hero.webp
@@ -11,7 +12,7 @@ imageCreditUrl: "https://commons.wikimedia.org/w/index.php?curid=115869032"
 sourceUrl: "https://cspc.co.in/"
 faqs:
   - q: "What is the last date for CSPTCL recruitment 2026?"
-    a: "26 November 2026, 11:55 PM. The online form opened on 6 November 2026 at 8 PM on cspc.co.in."
+    a: "The last date was extended from 26 November to 3 December 2026, 11:55 PM, for both the online form and fee payment. The form opened on 6 November 2026 at 8 PM on cspc.co.in."
   - q: "How many posts are there in CSPTCL recruitment 2026?"
     a: "1,501 posts across the three Chhattisgarh power companies (CSPDCL, CSPTCL and CSPGCL): 195 Class II posts under Advertisement 1/2026 and 1,306 Class III and IV posts under Advertisement 2/2026. The biggest groups are Data Entry Operator (609), Attendant (Plant) (300) and Junior Engineer (216)."
   - q: "Can candidates from other states apply for CSPTCL 2026?"
@@ -24,7 +25,9 @@ faqs:
     a: "Yes. Selected candidates must sign a service bond for at least 4 years, backed by a refundable security deposit: ₹3 lakh for Assistant Engineer level, ₹2 lakh for Junior Engineer, ₹1 lakh for other Class III posts and ₹50,000 for Attendant and Fire Attendant."
 ---
 
-**The Chhattisgarh State Power Companies have opened 1,501 posts, and the last date to apply is 26 November 2026 (11:55 PM).** It's one combined drive for CSPDCL (distribution), CSPTCL (transmission) and CSPGCL (generation), with posts from Assistant Engineer down to Data Entry Operator and plant Attendant. Apply online at **cspc.co.in**.
+**Update (29 Nov 2026):** The last date has been **extended to 3 December 2026 (11:55 PM)**, as shown on the official application portal and its instructions PDF. The old date was 26 November. Fee payment also runs till 3 December.
+
+**The Chhattisgarh State Power Companies have opened 1,501 posts, and the last date to apply is now 3 December 2026 (11:55 PM).** It's one combined drive for CSPDCL (distribution), CSPTCL (transmission) and CSPGCL (generation), with posts from Assistant Engineer down to Data Entry Operator and plant Attendant. Apply online at **cspc.co.in**.
 
 The catch for outsiders: **all Class III and IV posts are only for Chhattisgarh domicile candidates.** If you're from another state, only some Class II posts like Assistant Engineer are open to you, and only up to age 30.
 
@@ -34,7 +37,7 @@ The catch for outsiders: **all Class III and IV posts are only for Chhattisgarh 
 | Advertisements | 1/2026 (Class II) and 2/2026 (Class III and IV) |
 | Total posts | **1,501** (195 Class II + 1,306 Class III/IV) |
 | Biggest posts | Data Entry Operator 609, Attendant (Plant) 300, Junior Engineer 216 |
-| Apply online | 6 November 2026 (8 PM) to **26 November 2026 (11:55 PM)** |
+| Apply online | 6 November 2026 (8 PM) to **3 December 2026 (11:55 PM)** (extended from 26 Nov) |
 | Fee | ₹200 to ₹800, depending on post and category |
 | Age | 18/21 to 40 years (45 for SC, ST, OBC and women), as on 1 January 2026 |
 | Exam | Computer based test, 100 marks, 2 hours; date not announced yet |
@@ -185,9 +188,9 @@ If you're writing other exams too (say, a central PSU or SSC JE), think about th
 3. Register with your mobile number and email, then log in.
 4. Fill in your details, choose **one post** (and one branch for AE/JE), and upload your photo, signature and documents.
 5. Pay the fee online.
-6. Submit before **26 November 2026, 11:55 PM**, and save the printout.
+6. Submit before **3 December 2026, 11:55 PM**, and save the printout.
 
-Don't wait for the last two days. State power company sites are slow near the deadline.
+Don't wait for 2 or 3 December. State power company sites are slow near the deadline, and don't count on a second extension.
 
 ## Should you apply?
 

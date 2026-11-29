@@ -2,6 +2,7 @@
 title: "CISF Constable Admit Card 2026 Date: 27 Nov, CBE on 1 Dec"
 description: "CISF Constable Fire, Tradesmen, Driver and ASI LDCE admit card 2026 comes on 27 Nov. City slip by SMS on 17 Nov, CBE on 30 Nov and 1 Dec, shift timings inside."
 date: 2026-11-17T11:20:15+05:30
+updated: 2026-11-29
 category: govt-exams
 tags: ["CISF", "CISF admit card", "CISF Constable", "CISF Fire", "CISF Tradesman", "ASI LDCE", "CAPF jobs"]
 image: /images/posts/cisf-constable-admit-card-2026-hero.webp
@@ -11,7 +12,7 @@ imageCreditUrl: "https://commons.wikimedia.org/w/index.php?curid=81223534"
 sourceUrl: "https://cisfrectt.cisf.gov.in/"
 faqs:
   - q: "When will the CISF Constable admit card 2026 be released?"
-    a: "As per the CISF notice dated 13 November 2026, e-admit cards for Constable (Fire), Constable (Tradesmen), Constable (Driver & DCPO) and ASI/Exe (LDCE) will be available on cisfrectt.cisf.gov.in from 27 November 2026."
+    a: "It is out. CISF released the e-admit cards for Constable (Fire), Constable (Tradesmen), Constable (Driver & DCPO) and ASI/Exe (LDCE) on 27 November 2026. Log in at cisfrectt.cisf.gov.in with your Registration ID and Password. It won't be sent by post."
   - q: "What is the CISF Constable exam date 2026?"
     a: "The computer based exam for Constable (Fire), Constable (Tradesmen) and Constable (Driver & DCPO) is on 1 December 2026 in three shifts. ASI/Exe (LDCE) is on 30 November 2026 from 2 PM to 5:30 PM."
   - q: "Is there a separate CISF exam city slip link?"
@@ -19,10 +20,12 @@ faqs:
   - q: "What are the CISF Constable Fire, Tradesmen and Driver shift timings?"
     a: "Constable (Fire): 9 AM to 11 AM, entry from 7:30 AM, gate closes 8:30 AM. Constable (Tradesmen): 1 PM to 3 PM, entry 11:30 AM, gate closes 12:30 PM. Constable (Driver & DCPO): 5 PM to 7 PM, entry 3:30 PM, gate closes 4:30 PM."
   - q: "What should I do if I don't get the CISF exam city SMS or email?"
-    a: "Your admit card from 27 November will also show your centre, so you won't miss the exam. Until then, keep checking cisfrectt.cisf.gov.in and contact the helpline given on that site if the admit card itself doesn't open."
+    a: "It doesn't matter now. The admit card, out since 27 November, shows your full centre address, date and shift. Download it from cisfrectt.cisf.gov.in, and contact the helpline on that site if it doesn't open."
 ---
 
-**The CISF Constable admit card 2026 comes out on 27 November.** CISF will send your exam city, state, date and shift by **email and SMS on 17 November 2026**, and the e-admit cards open on [cisfrectt.cisf.gov.in](https://cisfrectt.cisf.gov.in/) from **27 November 2026**.
+**Update (29 Nov 2026):** The CISF admit card is **out**. CISF released the e-admit cards on **27 November 2026** for all four exams. Log in at [cisfrectt.cisf.gov.in](https://cisfrectt.cisf.gov.in/) with your **Registration ID and Password**. It will not come by post. A free **Mock Test** tab is also live on the same site (notice dated 25 November). ASI LDCE is tomorrow (30 Nov) and the Constable CBE is on 1 December.
+
+**The CISF Constable admit card 2026 came out on 27 November.** CISF sent the exam city, state, date and shift by **email and SMS on 17 November 2026**, and the e-admit cards are now live on [cisfrectt.cisf.gov.in](https://cisfrectt.cisf.gov.in/).
 
 This covers four recruitments in one go: **Constable (Fire)-2024, Constable (Tradesmen)-2024, Constable (Driver & DCPO)-2024** and the departmental **ASI/Exe (LDCE)-2023**. The computer based exam (CBE) is on **30 November and 1 December 2026**, across centres all over the country.
 
@@ -31,10 +34,10 @@ This covers four recruitments in one go: **Constable (Fire)-2024, Constable (Tra
 | Recruiting body | Central Industrial Security Force (CISF) |
 | Posts | CT (Fire)-2024, CT (Tradesmen)-2024, CT (Driver & DCPO)-2024, ASI/Exe (LDCE)-2023 |
 | Exam city, date and shift | Sent by **email/SMS on 17 November 2026** |
-| E-admit card | **From 27 November 2026** |
+| E-admit card | **Out (released 27 November 2026)** |
 | ASI/Exe (LDCE) CBE | **30 November 2026** |
 | Constable (Fire, Tradesmen, Driver & DCPO) CBE | **1 December 2026** |
-| Notice date | 13 November 2026 |
+| Notices | 13 Nov (schedule), 25 Nov (mock test), 27 Nov (admit card) |
 | Official site | [cisfrectt.cisf.gov.in](https://cisfrectt.cisf.gov.in/) |
 
 ## CISF exam date 2026 and shift timings
@@ -52,29 +55,23 @@ On 26 October, CISF had put out two notices calling these dates "tentative". The
 
 If you're in the Fire shift, the 8:30 AM gate close is the one to worry about. If your centre is in another town, honestly, travel the evening before. A 7:30 AM entry after an overnight bus with no buffer is how people miss exams.
 
-## CISF exam city slip: there's no download link this time
+## CISF exam city: sent by SMS and email
 
 Unlike SSC or RRB, CISF hasn't announced a separate city slip page. The notice says the **city, state, date and shift timing will reach you over email and SMS on 17 November 2026**.
 
-So today, do this:
-
-- Check the **email inbox and the spam/promotions folder** of the email ID you gave in your application.
-- Check SMS on the **mobile number you registered with**.
-- Once you know the city, look at train and bus options now. Bookings around 30 November and 1 December may fill up, because four exams run back to back.
-
-The message gives only the city. The full centre address comes on the admit card on 27 November.
+If you missed that message, don't worry. The admit card now shows the full centre address, so download it and go by that.
 
 ## How to download the CISF admit card 2026
 
-From 27 November 2026:
+The admit card is live now:
 
 1. Open the official CISF recruitment website, [cisfrectt.cisf.gov.in](https://cisfrectt.cisf.gov.in/).
 2. Click the **Login** option at the top of the home page.
-3. Log in with the details you created when you applied (CISF hasn't yet said which fields the admit card login needs).
+3. Log in with your **Registration ID and Password** (from when you applied).
 4. Open the e-admit card for your post and download the PDF.
 5. Print it on A4 paper. Keep one extra copy at home.
 
-Don't wait for the evening of 29 or 30 November. Four recruitments share one website, and government sites get slow when everyone logs in on the last day.
+Download it today. Four recruitments share one website, and it will be slow on 30 November evening. Before the exam, try the **Mock Test** link on the same site (click Sign in after opening it) to get used to the CBE screen. It's for practice only.
 
 ## Details to check on your CISF admit card
 
@@ -113,6 +110,6 @@ CISF's own recruitment site carries a **caution notice about fraudulent recruitm
 
 CISF hasn't announced the answer key or result dates yet. Its notices only ask candidates to keep checking the recruitment website for the next stages. We'll update this page when CISF puts out the answer key or result.
 
-My suggestion for the next 10 days: don't start any new topic. Take one timed practice paper every day at **the same hour as your shift**. If you're in the 5 PM Driver & DCPO shift, practise at 5 PM. Your brain gets used to working at that hour, and that matters more than one extra chapter.
+For the last day or two: don't start any new topic. Take one timed practice paper (or the CISF mock test) at **the same hour as your shift**. If you're in the 5 PM Driver & DCPO shift, practise at 5 PM. Your brain gets used to working at that hour, and that matters more than one extra chapter.
 
 Writing other forces exams this season? See the [SSC GD result 2026](/ssc-gd-result-2026) for the PET/PST stage of the GD Constable recruitment, which also fills CISF posts.

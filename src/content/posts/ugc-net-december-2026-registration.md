@@ -2,7 +2,7 @@
 title: "UGC NET December 2026: Apply by 28 Oct, Exam from 14 Dec"
 description: "UGC NET December 2026 registration is open till 28 October. Exam 14–18 and 21 Dec. Fee, eligibility, JRF age limit, exam pattern and how to apply."
 date: 2026-10-15T13:39:05+05:30
-updated: 2026-11-21
+updated: 2026-11-29
 category: govt-exams
 tags: ["UGC NET", "UGC NET December 2026", "NTA", "JRF", "Assistant Professor"]
 image: /images/posts/ugc-net-december-2026-registration-hero.webp
@@ -14,7 +14,7 @@ faqs:
   - q: "What is the last date for UGC NET December 2026 registration?"
     a: "28 October 2026, up to 11:50 PM, including fee payment. After that you can still apply from 29 to 31 October with a late fee of ₹500 on top of the normal fee."
   - q: "When is the UGC NET December 2026 exam?"
-    a: "On 14 to 18 December and 21 December 2026, in two shifts (9 AM–12 noon and 3–6 PM). NTA released the subject-wise schedule on 19 November. The exam city slip comes from 23 November and the admit card from 7 December."
+    a: "On 14 to 18 December and 21 December 2026, in two shifts (9 AM–12 noon and 3–6 PM). NTA released the subject-wise schedule on 19 November. The exam city slip came out on 25 November. NTA says the admit card will be issued separately in due course (the bulletin had said 7 December)."
   - q: "What is the UGC NET December 2026 application fee?"
     a: "₹1,150 for General, ₹600 for General-EWS and OBC-NCL, and ₹325 for SC, ST, PwD and third gender candidates. Pay online by card, net banking or UPI."
   - q: "What is the age limit for UGC NET JRF December 2026?"
@@ -25,7 +25,9 @@ faqs:
     a: "No. Each question carries 2 marks and there is no negative marking. Attempt every question; a blank gets zero anyway."
 ---
 
-**Update (21 November 2026):** NTA has released the **subject-wise exam schedule** (public notice dated 19 November). The exam is in **two shifts, 9 AM–12 noon and 3–6 PM**, on 14–18 and 21 December. The notice says the **city intimation slip comes 21 days before the exam**, which matches the 23 November date. Popular subjects: **Computer Science (14 Dec, Shift 2)**, **Education (15 Dec, Shift 1)**, **Management (15 Dec, Shift 2)**, **Commerce (16 Dec, Shift 2)**, **English (17 Dec, Shift 1)**, **Hindi (18 Dec, Shift 1)**, **Law (18 Dec, Shift 2)** and **Economics (21 Dec, Shift 1)**. Full list [below](#ugc-net-december-2026-subject-wise-exam-schedule).
+**Update (29 November 2026):** The **exam city slip is out** (NTA notice dated 25 November) on [ugcnet.nta.nic.in](https://ugcnet.nta.nic.in/). Log in with your application number and password/date of birth. It is **not the admit card**; NTA says the admit card comes "in due course" (the bulletin had said 7 December). Of 9,76,008 candidates, 97.74% got one of their four chosen cities. The **22,050 candidates who got a city outside their choices** can pick a new city where seats are free, but only **till 29 November 2026, 11:55 PM (today)**. It's first come, first served, and if you do nothing, your 25 November city stays. Helpdesk: 011-40759000 / 011-69227700, toll-free 1800 180 4747.
+
+**Earlier (21 November 2026):** NTA has released the **subject-wise exam schedule** (public notice dated 19 November). The exam is in **two shifts, 9 AM–12 noon and 3–6 PM**, on 14–18 and 21 December. The notice says the **city intimation slip comes 21 days before the exam**, (NTA finally released it on 25 November). Popular subjects: **Computer Science (14 Dec, Shift 2)**, **Education (15 Dec, Shift 1)**, **Management (15 Dec, Shift 2)**, **Commerce (16 Dec, Shift 2)**, **English (17 Dec, Shift 1)**, **Hindi (18 Dec, Shift 1)**, **Law (18 Dec, Shift 2)** and **Economics (21 Dec, Shift 1)**. Full list [below](#ugc-net-december-2026-subject-wise-exam-schedule).
 
 **Earlier (13 November 2026):** Registration and the correction window are **closed**. The next step is the **exam city slip from 23 November**, then the **admit card from 7 December**. The exam runs on **14–18 and 21 December 2026**.
 
@@ -44,7 +46,7 @@ These dates and rules are from NTA's public notice dated 8 October, the corrigen
 | Late application | 29 to 31 October 2026, with ₹500 late fee |
 | Correction window | 2 to 4 November 2026 |
 | Exam dates | **14 to 18 and 21 December 2026** |
-| City slip / admit card | City slip from **23 Nov**, admit card from **7 Dec** |
+| City slip / admit card | City slip **out (25 Nov)**; admit card "in due course" (bulletin said 7 Dec) |
 | Mode | Computer-based test, 3 hours, no break |
 | Fee | ₹1,150 General, ₹600 EWS/OBC-NCL, ₹325 SC/ST/PwD/third gender |
 | JRF age limit | 30 years as on 1 December 2026 (relaxation below) |
@@ -73,9 +75,9 @@ Helpline for any problem: **011-40759000** or ugcnet@nta.ac.in.
 | Online application and fee payment | 8 to 28 October 2026 (11:50 PM) |
 | Late application with ₹500 extra | 29 to 31 October 2026 (11:50 PM) |
 | Correction in application form | 2 to 4 November 2026 (11:50 PM) |
-| Exam city intimation | From **23 November 2026** |
-| Admit card | From **7 December 2026** |
-| Exam | 14 to 18 and 21 December 2026 (subject-wise schedule later) |
+| Exam city intimation | **Out on 25 November 2026** (planned 23 Nov) |
+| Admit card | In due course (bulletin said **7 December 2026**) |
+| Exam | 14 to 18 and 21 December 2026 (subject-wise schedule out) |
 | Answer key and result | To be announced |
 
 NTA says all dates are tentative. The late-fee window is a backup, not a plan. Apply before 28 October and save ₹500.
@@ -209,4 +211,4 @@ Yes, if you have a PG degree (or will finish one soon) and see yourself in teach
 
 Be realistic about JRF, though. Only a small part of the qualified candidates get it, so plan for more than one attempt if JRF is your goal. If you're also looking at state-level eligibility, our [TG SET answer key post](/tg-set-answer-key-2026) covers Telangana's own test, which many people write alongside NET.
 
-Next step: open the bulletin, check your PG percentage against the 55%/50% rule, and apply before 28 October. I'll update this page when the subject-wise schedule, city slip (23 November) and admit card (7 December) come out.
+Next step: open the bulletin, check your PG percentage against the 55%/50% rule, and apply before 28 October. I'll update this page when the admit card comes out.
