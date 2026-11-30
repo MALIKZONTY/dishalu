@@ -2,7 +2,7 @@
 title: "CAT 2026 Admit Card Out 6 Nov: Exam 29 Nov, 170 Cities"
 description: "CAT 2026 admit card is out on 6 November at iimcat.ac.in for the 29 November exam. How to download it, details to check, and the exam-day rules to know."
 date: 2026-11-03T19:32:24+05:30
-updated: 2026-11-06
+updated: 2026-11-30
 category: careers
 tags: ["CAT 2026", "admit card", "IIM", "MBA entrance"]
 image: /images/posts/cat-2026-admit-card-hero.webp
@@ -25,7 +25,9 @@ faqs:
     a: "IIM Indore. All disputes about CAT 2026 fall under the courts in Indore, as per the advertisement."
 ---
 
-**Update (6 November 2026):** The **CAT 2026 admit card download begins today, 6 November 2026,** on [iimcat.ac.in](https://iimcat.ac.in). The advertisement had said 4 November, but IIM Indore's [media release of 4 November (PDF)](https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/9901914301.pdf) moved the window to **6–29 November**. It also says admit cards have been generated for all eligible candidates, and a free mock test is live on the CAT website from 6 November.
+**Update (30 November 2026):** **CAT 2026 is over.** IIM Indore held it on **29 November** in three slots. Next comes the **candidate response sheet and provisional answer key** on [iimcat.ac.in](https://iimcat.ac.in), with a short window to raise objections. IIM Indore hasn't announced the date yet. Going by past years it usually comes in the first week of December, but that's not official. Keep your CAT login ready, because the response sheet is only in your candidate login. The result is due in the first week of January 2027 (tentative), as per the CAT advertisement.
+
+**Earlier (6 November 2026):** The **CAT 2026 admit card download begins today, 6 November 2026,** on [iimcat.ac.in](https://iimcat.ac.in). The advertisement had said 4 November, but IIM Indore's [media release of 4 November (PDF)](https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/9901914301.pdf) moved the window to **6–29 November**. It also says admit cards have been generated for all eligible candidates, and a free mock test is live on the CAT website from 6 November.
 
 You can download the card any time until **29 November**, which is also the exam day. IIM Indore is the convening IIM this year.
 

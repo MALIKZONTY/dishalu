@@ -2,7 +2,7 @@
 title: "NSP Scholarship 2026-27: Last Date 30 Nov, Who Can Apply"
 description: "NSP scholarship 2026-27 last date extended to 30 November (NMMS 15 Nov). Schemes open, amounts up to ₹50,000 a year, who can apply, how to avoid rejection."
 date: 2026-10-04T17:06:00+05:30
-updated: 2026-11-21
+updated: 2026-11-30
 category: govt-schemes
 tags: ["NSP", "scholarship", "AICTE Pragati", "students", "National Scholarship Portal"]
 image: /images/posts/nsp-scholarship-2026-27-last-date-hero.webp
@@ -25,7 +25,9 @@ faqs:
     a: "The most common reasons are the college not verifying the application in time, a bank account not linked with Aadhaar, wrong income or caste certificate details, and name mismatches between documents."
 ---
 
-**Update (21 November 2026):** **9 days left.** The NSP scheme list still shows **30 November 2026** as the last date for most central scholarships, with institute verification mostly by **15 December**. No new extension has been announced. Apply this week, because NSP gets slow in the last 3–4 days every year.
+**Update (30 November 2026):** **Today is the last day** to apply for most central scholarships on NSP. As of tonight, the official NSP homepage still shows **30-11-2026** as the last date (for example, for the PM-USP Central Sector Scheme), and no extension has been announced. If you have already applied, the next step is **college (institute) verification by 15 December**. After that, district, state and ministry checks run till **31 December**. Log in to NSP to check your status, and if it still says "pending at institute", go to your college's scholarship desk this week. I'll update this page if NSP extends the date.
+
+**Earlier (21 November 2026):** **9 days left.** The NSP scheme list still shows **30 November 2026** as the last date for most central scholarships, with institute verification mostly by **15 December**. No new extension has been announced. Apply this week, because NSP gets slow in the last 3–4 days every year.
 
 **Earlier (17 November 2026):** **Only 13 days left.** Most central scholarships on NSP still close on **30 November 2026**, and no further extension has been announced. **NMMS and PM YASASVI (School) closed on 15 November** (the Ministry of Education's [PIB release](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2330936&reg=48&lang=2) confirms NMMS). If you applied for NMMS, your school must verify the form by 30 November, then the district by 15 December.
 
