@@ -2,7 +2,7 @@
 title: "CISF Constable Admit Card 2026 Date: 27 Nov, CBE on 1 Dec"
 description: "CISF Constable Fire, Tradesmen, Driver and ASI LDCE admit card 2026 comes on 27 Nov. City slip by SMS on 17 Nov, CBE on 30 Nov and 1 Dec, shift timings inside."
 date: 2026-11-17T11:20:15+05:30
-updated: 2026-11-30
+updated: 2026-12-01
 category: govt-exams
 tags: ["CISF", "CISF admit card", "CISF Constable", "CISF Fire", "CISF Tradesman", "ASI LDCE", "CAPF jobs"]
 image: /images/posts/cisf-constable-admit-card-2026-hero.webp
@@ -23,7 +23,9 @@ faqs:
     a: "It doesn't matter now. The admit card, out since 27 November, shows your full centre address, date and shift. Download it from cisfrectt.cisf.gov.in, and contact the helpline on that site if it doesn't open."
 ---
 
-**Update (30 Nov 2026):** The **ASI/Exe (LDCE) exam is being held today**, and the **Constable (Fire), Tradesmen and Driver & DCPO CBE is tomorrow, 1 December**. The admit cards are still on [cisfrectt.cisf.gov.in](https://cisfrectt.cisf.gov.in/) under the notice board. Print yours tonight if you haven't. CISF hasn't announced an answer key date yet. I'll add it here when the notice comes out.
+**Update (1 Dec 2026):** Both CBE days are now over: **ASI/Exe (LDCE) on 30 November** and **Constable (Fire), Tradesmen and Driver & DCPO today, 1 December**. As of this evening, the notice board on [cisfrectt.cisf.gov.in](https://cisfrectt.cisf.gov.in/) has **no answer key notice yet**. Some websites say the key is "out" or will come "the same day"; that isn't on the official site, so ignore it. Note down the questions you remember while they're fresh, and keep your Registration ID and Password handy for when the key and objection window open. I'll update this page with the date and objection fee once CISF posts it.
+
+**Earlier (30 Nov 2026):** The **ASI/Exe (LDCE) exam is being held today**, and the **Constable (Fire), Tradesmen and Driver & DCPO CBE is tomorrow, 1 December**. The admit cards are still on [cisfrectt.cisf.gov.in](https://cisfrectt.cisf.gov.in/) under the notice board. Print yours tonight if you haven't. CISF hasn't announced an answer key date yet. I'll add it here when the notice comes out.
 
 **Earlier (29 Nov 2026):** The CISF admit card is **out**. CISF released the e-admit cards on **27 November 2026** for all four exams. Log in at [cisfrectt.cisf.gov.in](https://cisfrectt.cisf.gov.in/) with your **Registration ID and Password**. It will not come by post. A free **Mock Test** tab is also live on the same site (notice dated 25 November). ASI LDCE is tomorrow (30 Nov) and the Constable CBE is on 1 December.
 

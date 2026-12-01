@@ -2,7 +2,7 @@
 title: "SSC CHSL 2026 Last Date 7 October: Apply, Fee, Eligibility"
 description: "SSC CHSL 2026 last date to apply is 7 October, 11 PM. 2,536 vacancies for 12th pass. Eligibility, fee, salary and step-by-step application guide."
 date: 2026-10-03T18:50:00+05:30
-updated: 2026-11-21
+updated: 2026-12-01
 category: govt-exams
 tags: ["SSC CHSL", "SSC", "12th pass jobs", "central govt jobs"]
 image: /images/posts/ssc-chsl-2026-last-date-hero.webp
@@ -22,12 +22,14 @@ faqs:
   - q: "What is the SSC CHSL 2026 application fee?"
     a: "₹100. Women, SC, ST, PwBD and ex-servicemen candidates don't pay any fee."
   - q: "When is the SSC CHSL 2026 Tier 1 exam?"
-    a: "SSC's notice dated 1 October 2026 gives the proposed Tier 1 dates as 30 November to 31 December 2026. Your own date, shift and centre will be on your admit card."
+    a: "SSC's notice dated 23 November 2026 says Tier 1 runs from 3 to 31 December 2026 (the earlier proposed start was 30 November). Your own date, shift and centre will be on your admit card."
   - q: "When is the SSC CHSL 2026 correction window?"
     a: "14 to 16 October 2026, up to 11 PM. Only candidates who applied and paid (if required) by the deadline can edit. It costs ₹200 for the first correction and ₹500 for the second, for every category."
 ---
 
-**Update (21 November 2026):** SSC still hasn't put up the CHSL 2026 Tier 1 exam city slip or admit card. The latest notices on ssc.gov.in (up to 19 November) cover JE, SI and GD, not CHSL. No notice has moved the **30 November** start date. Since SSC gives city details about 7–10 days before an exam, expect the city slip any day now. You'll find it by logging in at ssc.gov.in. Your admit card follows 2–3 days before your own exam date.
+**Update (1 December 2026):** SSC's notice of 23 November moved the Tier 1 start: the exam now runs from **3 to 31 December 2026** (not 30 November). Exam city details are in your login on ssc.gov.in, and admit cards come **2–3 days before your own exam date**. Full download steps, the Aadhaar unlock rule and what to carry are in our [SSC CHSL admit card 2026](/ssc-chsl-admit-card-2026) post.
+
+**Earlier (21 November 2026):** SSC still hasn't put up the CHSL 2026 Tier 1 exam city slip or admit card. The latest notices on ssc.gov.in (up to 19 November) cover JE, SI and GD, not CHSL. No notice has moved the **30 November** start date. Since SSC gives city details about 7–10 days before an exam, expect the city slip any day now. You'll find it by logging in at ssc.gov.in. Your admit card follows 2–3 days before your own exam date.
 
 **Earlier (13 November 2026):** Applications and the correction window are **closed**. **Tier 1 is from 30 November to 31 December 2026** (SSC's proposed schedule). Exam city slips and admit cards haven't come yet. SSC usually puts up the city slip about a week before the exam and the admit card 2–3 days before your date.
 
@@ -44,7 +46,7 @@ If you missed it, there's no late window. The rest of this page still covers eli
 | Last date to apply | 7 October 2026, 11 PM (closed) |
 | Last date for fee payment | 8 October 2026, 11 PM (closed) |
 | **Correction window** | **14 to 16 October 2026, 11 PM** |
-| **Tier 1 exam** | **30 November to 31 December 2026** (proposed) |
+| **Tier 1 exam** | **3 to 31 December 2026** (SSC notice, 23 Nov) |
 | Vacancies | About 2,536 (tentative) |
 | Qualification | 12th pass |
 | Official website | [ssc.gov.in](https://ssc.gov.in/) |
@@ -176,7 +178,7 @@ A few things to keep in mind:
 
 1. **14 to 16 October:** correction window, only if you made a mistake
 2. **Exam city slip and region-wise admit cards:** a few days before your Tier 1 date
-3. **Tier 1 exam:** 30 November to 31 December 2026 (proposed)
+3. **Tier 1 exam:** 3 to 31 December 2026
 4. **Tier 1 answer key, result, then Tier 2 and the skill test** (dates not announced)
 
 We'll update this page when the city slip and admit card come out.

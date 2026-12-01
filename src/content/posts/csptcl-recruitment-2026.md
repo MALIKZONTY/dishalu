@@ -2,7 +2,7 @@
 title: "CSPTCL Recruitment 2026: 1,501 Posts, Apply by 3 Dec"
 description: "CSPTCL recruitment 2026: 1,501 AE, JE, DEO, Attendant and other posts in CG power companies. Post-wise vacancies, age, fee, pay, exam pattern and how to apply."
 date: 2026-11-11T10:40:00+05:30
-updated: 2026-11-29
+updated: 2026-12-01
 category: govt-exams
 tags: ["CSPTCL", "CSPDCL", "CSPGCL", "Chhattisgarh jobs", "Junior Engineer", "Data Entry Operator", "power sector jobs"]
 image: /images/posts/csptcl-recruitment-2026-hero.webp
@@ -25,7 +25,9 @@ faqs:
     a: "Yes. Selected candidates must sign a service bond for at least 4 years, backed by a refundable security deposit: ₹3 lakh for Assistant Engineer level, ₹2 lakh for Junior Engineer, ₹1 lakh for other Class III posts and ₹50,000 for Attendant and Fire Attendant."
 ---
 
-**Update (29 Nov 2026):** The last date has been **extended to 3 December 2026 (11:55 PM)**, as shown on the official application portal and its instructions PDF. The old date was 26 November. Fee payment also runs till 3 December.
+**Update (1 Dec 2026): Only 2 days left.** The last date is **Thursday, 3 December 2026, 11:55 PM**, for both the application and the fee. No further extension has been announced. Don't leave it for the last evening: power company portals get slow near the deadline, and a failed payment on the final night can't be fixed later. Keep your domicile certificate, caste certificate (if any) and degree/diploma marks ready before you start.
+
+**Earlier (29 Nov 2026):** The last date has been **extended to 3 December 2026 (11:55 PM)**, as shown on the official application portal and its instructions PDF. The old date was 26 November. Fee payment also runs till 3 December.
 
 **The Chhattisgarh State Power Companies have opened 1,501 posts, and the last date to apply is now 3 December 2026 (11:55 PM).** It's one combined drive for CSPDCL (distribution), CSPTCL (transmission) and CSPGCL (generation), with posts from Assistant Engineer down to Data Entry Operator and plant Attendant. Apply online at **cspc.co.in**.
 
