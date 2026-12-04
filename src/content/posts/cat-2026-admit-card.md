@@ -2,7 +2,7 @@
 title: "CAT 2026 Admit Card Out 6 Nov: Exam 29 Nov, 170 Cities"
 description: "CAT 2026 admit card is out on 6 November at iimcat.ac.in for the 29 November exam. How to download it, details to check, and the exam-day rules to know."
 date: 2026-11-03T19:32:24+05:30
-updated: 2026-11-30
+updated: 2026-12-04
 category: careers
 tags: ["CAT 2026", "admit card", "IIM", "MBA entrance"]
 image: /images/posts/cat-2026-admit-card-hero.webp
@@ -19,13 +19,17 @@ faqs:
     a: "29 November 2026, in three sessions. It's a computer-based test held in about 170 test cities."
   - q: "Can I change my CAT 2026 test centre or session?"
     a: "No. The test city, centre and session are allotted by the CAT authorities, and the admit card shows the final allotment. Plan your travel around it."
+  - q: "Is the CAT 2026 answer key out?"
+    a: "Yes. IIM Indore released the candidate response sheets and provisional answer key for all three slots on 3 December 2026, in your login at iimcat.ac.in. You can raise objections from 8 December (12 noon) to 10 December 2026 (11:55 PM)."
   - q: "When is the CAT 2026 result?"
     a: "The first week of January 2027 (tentative), as per the official advertisement."
   - q: "Who is conducting CAT 2026?"
     a: "IIM Indore. All disputes about CAT 2026 fall under the courts in Indore, as per the advertisement."
 ---
 
-**Update (30 November 2026):** **CAT 2026 is over.** IIM Indore held it on **29 November** in three slots. Next comes the **candidate response sheet and provisional answer key** on [iimcat.ac.in](https://iimcat.ac.in), with a short window to raise objections. IIM Indore hasn't announced the date yet. Going by past years it usually comes in the first week of December, but that's not official. Keep your CAT login ready, because the response sheet is only in your candidate login. The result is due in the first week of January 2027 (tentative), as per the CAT advertisement.
+**Update (4 December 2026):** **The CAT 2026 response sheet and provisional answer key are out.** IIM Indore released them on **3 December 2026** for all three slots, in your candidate login on [iimcat.ac.in](https://iimcat.ac.in). The **objection window opens on 8 December (12 noon) and closes on 10 December 2026 (11:55 PM)**. There's a fee per question, shown on the objection page. In past years it was refunded if the objection was accepted. Work out your raw score now: **+3 for each right answer, −1 for each wrong MCQ, 0 for a wrong TITA** (see [how to calculate](#how-to-calculate-your-cat-2026-score)). The result is still due in the first week of January 2027 (tentative).
+
+**Earlier (30 November 2026):** **CAT 2026 is over.** IIM Indore held it on **29 November** in three slots. Next comes the **candidate response sheet and provisional answer key** on [iimcat.ac.in](https://iimcat.ac.in), with a short window to raise objections. IIM Indore hasn't announced the date yet. Going by past years it usually comes in the first week of December, but that's not official. Keep your CAT login ready, because the response sheet is only in your candidate login. The result is due in the first week of January 2027 (tentative), as per the CAT advertisement.
 
 **Earlier (6 November 2026):** The **CAT 2026 admit card download begins today, 6 November 2026,** on [iimcat.ac.in](https://iimcat.ac.in). The advertisement had said 4 November, but IIM Indore's [media release of 4 November (PDF)](https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/9901914301.pdf) moved the window to **6–29 November**. It also says admit cards have been generated for all eligible candidates, and a free mock test is live on the CAT website from 6 November.
 
@@ -109,9 +113,20 @@ If IIM Indore changes anything for 2026, it will be in the instructions on your 
 
 Don't carry a phone, smartwatch, calculator or any paper. The test screen has an on-screen calculator, and the centre gives you a scribble pad. Reach well before the reporting time on your card. Late entry is not allowed once the gate closes.
 
+## How to calculate your CAT 2026 score
+
+1. Log in at [iimcat.ac.in](https://iimcat.ac.in) with your User ID and password.
+2. Open the **response sheet** for your slot. It shows each question, the answer you marked and the official answer.
+3. Count your right answers, wrong MCQs and wrong TITA answers, section by section.
+4. **Raw score = (3 × right answers) − (1 × wrong MCQs).** Wrong TITA answers and skipped questions get 0.
+
+Your raw score is not your final score. IIM Indore scales scores across the three slots, then turns them into percentiles. So the same raw score can mean a slightly different percentile in different slots. Treat any online "percentile predictor" as a rough guess.
+
+**Raising an objection:** only if you're sure the official answer is wrong. Log in between 8 December (12 noon) and 10 December (11:55 PM), pick the question, explain why, and pay the fee per question online. Keep the reasoning short and clear. Objections are reviewed by subject experts, and if one is accepted, the change applies to everyone in that slot.
+
 ## What comes after the exam
 
-- **Response sheet and provisional answer key:** these came out in early December in past years, with a short objection window. No 2026 dates have been announced.
+- **Response sheet and provisional answer key:** out on 3 December 2026. Objections from 8 December (12 noon) to 10 December (11:55 PM).
 - **Result:** first week of January 2027 (tentative), as per the advertisement.
 - **Shortlisting:** each IIM publishes its own shortlisting criteria for interviews. The advertisement is clear that meeting the minimum eligibility alone "will not ensure consideration for shortlisting".
 - **Non-IIM colleges:** many business schools accept CAT 2026 scores. Their selection is their own, and IIMs have no role in it.

@@ -2,7 +2,7 @@
 title: "UGC NET December 2026: Apply by 28 Oct, Exam from 14 Dec"
 description: "UGC NET December 2026 registration is open till 28 October. Exam 14–18 and 21 Dec. Fee, eligibility, JRF age limit, exam pattern and how to apply."
 date: 2026-10-15T13:39:05+05:30
-updated: 2026-12-01
+updated: 2026-12-04
 category: govt-exams
 tags: ["UGC NET", "UGC NET December 2026", "NTA", "JRF", "Assistant Professor"]
 image: /images/posts/ugc-net-december-2026-registration-hero.webp
@@ -25,7 +25,9 @@ faqs:
     a: "No. Each question carries 2 marks and there is no negative marking. Attempt every question; a blank gets zero anyway."
 ---
 
-**Update (1 December 2026):** NTA has opened the **scribe details portal for eligible PwD/PwBD candidates** (public notice dated 1 December 2026). If you need a scribe, log in at [ugcnet.nta.nic.in](https://ugcnet.nta.nic.in/), click **"Register Scribe Details"** on your candidate homepage, pick your scribe option and submit, **between 1 and 3 December 2026 (5 PM)**. The button shows only for candidates eligible for a scribe. After you submit, the details appear under "View Application Form". The **admit card is not out yet**; NTA still says only "in due course" (the bulletin had said 7 December). Source: [NTA notice, 1 Dec 2026 (PDF)](https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/20261201655219007.pdf).
+**Update (4 December 2026):** The **UGC NET December 2026 admit card is not out yet.** NTA's latest notice for this exam is still the scribe notice of 1 December; the scribe window closed on **3 December (5 PM)**. NTA says the admit card comes "in due course", and the Information Bulletin gave **7 December 2026**. The exam starts on **14 December**, so expect the card in the next few days on [ugcnet.nta.nic.in](https://ugcnet.nta.nic.in/). Keep your application number and password ready, and check the subject-wise schedule [below](#ugc-net-december-2026-subject-wise-exam-schedule) for your date and shift. I'll update this post when the admit card link goes live.
+
+**Earlier (1 December 2026):** NTA has opened the **scribe details portal for eligible PwD/PwBD candidates** (public notice dated 1 December 2026). If you need a scribe, log in at [ugcnet.nta.nic.in](https://ugcnet.nta.nic.in/), click **"Register Scribe Details"** on your candidate homepage, pick your scribe option and submit, **between 1 and 3 December 2026 (5 PM)**. The button shows only for candidates eligible for a scribe. After you submit, the details appear under "View Application Form". The **admit card is not out yet**; NTA still says only "in due course" (the bulletin had said 7 December). Source: [NTA notice, 1 Dec 2026 (PDF)](https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/20261201655219007.pdf).
 
 **Earlier (29 November 2026):** The **exam city slip is out** (NTA notice dated 25 November) on [ugcnet.nta.nic.in](https://ugcnet.nta.nic.in/). Log in with your application number and password/date of birth. It is **not the admit card**; NTA says the admit card comes "in due course" (the bulletin had said 7 December). Of 9,76,008 candidates, 97.74% got one of their four chosen cities. The **22,050 candidates who got a city outside their choices** can pick a new city where seats are free, but only **till 29 November 2026, 11:55 PM (today)**. It's first come, first served, and if you do nothing, your 25 November city stays. Helpdesk: 011-40759000 / 011-69227700, toll-free 1800 180 4747.
 
